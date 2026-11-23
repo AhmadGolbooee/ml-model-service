@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+data/*.csv
+*.egg-info/
+.coverage
+htmlcov/
+
+# Model artifacts are produced by `make train` / the Docker build, not committed.
+models/*
+!models/.gitkeep
